@@ -2,7 +2,7 @@
 
 Nós segmentamos o o sistema em componentes individuais para simplificar a escolha e construção de cada item, e possíveis modificações. A escolha dos componentes seguem dois critérios: preço e facilidade de aquisição dos itens.
 
-O sistema consiste em:
+## O sistema consiste em:
 
 * [[Frasco de reação|ReactionFlask]]
 * [[Tampa do frasco|Lid]]
