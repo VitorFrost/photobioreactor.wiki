@@ -6,7 +6,7 @@ Nós segmentamos o o sistema em componentes individuais para simplificar a escol
 O sistema consiste em:
 
 * [[Frasco de reação|ReactionFlask]]
-* Tampa do frasco
+* [[Tampa do frasco|Lid]]
 * Sistema de agitação
 * Injeção de Nutrientes
 * Entrada e saída de gases
