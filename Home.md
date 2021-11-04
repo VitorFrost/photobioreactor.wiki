@@ -5,7 +5,7 @@ Nós segmentamos o o sistema em componentes individuais para simplificar a escol
 
 O sistema consiste em:
 
-* [ReactionFlask](Frasco de reação)
+* [Frasco de reação|[ReactionFlask]]
 * Tampa do frasco
 * Sistema de agitação
 * Injeção de Nutrientes
