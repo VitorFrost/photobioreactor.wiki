@@ -5,14 +5,15 @@ Nós segmentamos o o sistema em componentes individuais para simplificar a escol
 
 O sistema consiste em:
 
-    Frasco de reação
-    Tampa do frasco
-    Sistema de agitação
-    Injeção de Nutrientes
-    Entrada e saída de gases
-    Leitura e controle da temperatura
-    Leitura do pH
-    Iluminação controlada
-    Sensor de luz e/ou cor
-    Sistema de amostragem
-    Placas e software de controle
+* [ReactionFlask](Frasco de reação)
+* Tampa do frasco
+* Sistema de agitação
+* Injeção de Nutrientes
+* Entrada e saída de gases
+* Leitura e controle da temperatura
+* Leitura do pH
+* Iluminação controlada
+* Sensor de luz e/ou cor
+* Sistema de amostragem
+* Controller Hardware
+* Controller Software 
