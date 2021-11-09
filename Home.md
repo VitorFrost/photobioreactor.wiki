@@ -1,7 +1,7 @@
 # Welcome to the Open PhotoBioReactor Wiki!
 
 ## What is a Bioreactor and a Photobioreacotr?
-In chemistry engineering, an chemical **Reactor **is the fisical place where chemical transformations occur, generating products. As for the **BIO**reactor, it means you use a living cell, or use substances derived from organisms, to generate the desired products. 
+In chemistry engineering, an chemical **Reactor** is the physical volume where chemical transformations occur, generating products. As for the **BIO**reactor, it means you use a living cell, or use substances derived from organisms, to generate the desired products. 
 And a **PHOTO**bioreactor, is the device that provides light in a controlled manner to cells or substances that need energy from the photons to occur or growth. 
 
 We isolated the system components in topicsto simplify the construction of each item and available mods.
