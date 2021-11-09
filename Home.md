@@ -1,18 +1,22 @@
-# Welcome to the PhotoBioReactor wiki!
+# Welcome to the Open PhotoBioReactor Wiki!
 
-Nós segmentamos o o sistema em componentes individuais para simplificar a escolha e construção de cada item, e possíveis modificações. A escolha dos componentes seguem dois critérios: preço e facilidade de aquisição dos itens.
+## What is a Bioreactor and a Photobioreacotr?
+In chemistry engineering, an chemical **Reactor **is the fisical place where chemical transformations occur, generating products. As for the **BIO**reactor, it means you use a living cell, or use substances derived from organisms, to generate the desired products. 
+And a **PHOTO**bioreactor, is the device that provides light in a controlled manner to cells or substances that need energy from the photons to occur or growth. 
 
-## O sistema consiste em:
+We isolated the system components in topicsto simplify the construction of each item and available mods.
 
-* [[Frasco de reação|ReactionFlask]]
-* [[Tampa do frasco|Lid]]
-* Sistema de agitação
-* Injeção de Nutrientes
-* Entrada e saída de gases
-* Leitura e controle da temperatura
-* Leitura do pH
-* Iluminação controlada
-* Sensor de luz e/ou cor
-* Sistema de amostragem
+## System components:
+
+* [[Reaction Flask|ReactionFlask]]
+* [[Lid|Lid]]
+* Agitation system
+* Nutrients Injection
+* Gas Inlet & Outlet
+* Temperature reading and controlling
+* pH monitoring
+* Light source and control
+* Color sensor
+* Samples system
 * Controller Hardware
 * Controller Software 
