@@ -20,3 +20,6 @@ We isolated the system components in topicsto simplify the construction of each 
 * Samples system
 * Controller Hardware
 * Controller Software 
+
+
+![Partially mounted system](https://github.com/VitorFrost/photobioreactor/blob/main/Images/partially%20mounted.jpg)
