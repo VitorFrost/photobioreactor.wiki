@@ -10,9 +10,9 @@ We isolated the system components in topicsto simplify the construction of each 
 
 * [[Reaction Flask|ReactionFlask]]
 * [[Lid|Lid]]
-* [[Agitation system|https://github.com/VitorFrost/photobioreactor/wiki/Agitation-system]]
-* Nutrients Injection
-* Gas Inlet & Outlet
+* [[Agitation system|Agitation-system]]
+* [[Nutrients Injection|Nutrient-Injection]]
+* [[Gas Inlet & Outlet|Gas-Inlet-&-Outlet]]
 * Temperature reading and controlling
 * pH monitoring
 * Light source and control
