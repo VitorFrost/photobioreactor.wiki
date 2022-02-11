@@ -12,7 +12,7 @@ We isolated the system components in topics to simplify the construction of each
 * [[Lid|Lid]]
 * [[Agitation system|Agitation-system]]
 * [[Nutrients Injection|Nutrient-Injection]]
-* [Gas Inlet & Outlet](Gas-Inlet-&-Outlet)]
+* [Gas Inlet & Outlet](Gas-Inlet-&-Outlet)
 * [[Temperature reading and controlling]]
 * [[pH monitoring]]
 * [[Light source and control]]
