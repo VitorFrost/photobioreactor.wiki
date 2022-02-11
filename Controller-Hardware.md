@@ -1,0 +1,1 @@
+We have chose the [Raspberry Pi](www.raspberrypi.org) single board computer platform to read and control everything.
