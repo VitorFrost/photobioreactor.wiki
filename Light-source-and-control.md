@@ -1,5 +1,5 @@
 As a light source, it was developed a printable structure to hold commercial 12V Led light strips.
-This support file is available here: [3D printable parts](https://github.com/VitorFrost/photobioreactor/3D_parts)
+This support file is available here: [3D printable parts](https://github.com/VitorFrost/photobioreactor/tree/main/3D_parts)
 
 ![Leds rings](https://github.com/VitorFrost/photobioreactor/blob/main/Images/LED%20system/Led%20rings.jpg)
 
