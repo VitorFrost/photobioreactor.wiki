@@ -1,1 +1,1 @@
-The system software will be based on the [Pioreactor](https://github.com/Pioreactor/) project.
+The system software will be based on the [Mycodo](https://github.com/kizniche/Mycodo) project.
